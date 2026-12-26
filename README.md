@@ -4,11 +4,13 @@
 
 ## Как начать играть
 
-1. Скачайте лаунчер: **[AsuraLauncher-Setup-1.1.8.exe](https://github.com/AsuraRealms/asura-realms/releases/download/pack-0.11.64/AsuraLauncher-Setup-1.1.8.exe)**
+1. Скачайте **[лаунчер 1.2.0 для Windows x64](https://github.com/AsuraRealms/asura-realms/releases/download/pack-0.11.68/AsuraLauncher-Setup-1.2.0.exe)**.
 2. Установите и запустите, введите ник.
 3. Нажмите «Играть» — лаунчер сам скачает Java, Minecraft, NeoForge и сборку и будет обновлять её.
 
-Текущая сборка **0.11.64**. Лаунчер **1.1.8** поддерживает обновление из приложения.
+Текущая сборка **[0.11.68](https://github.com/AsuraRealms/asura-realms/releases/tag/pack-0.11.68)**. Если у вас уже есть лаунчер, закройте игру и нажмите «Обновить». Перед первым входом в старый мир откройте «Мои миры» и нажмите «Создать копию».
+
+[Discord](https://discord.gg/CPhXa8X2yY) · [Telegram](https://t.me/asurarealms)
 
 ## Моды других авторов
 
